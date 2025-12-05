@@ -1,0 +1,13 @@
+{
+  "table": "users",
+  "columns": {
+    "id": {
+      "type": "int",
+      "primary": true
+    },
+    "email": {
+      "type": "varchar(255)",
+      "unique": true
+    }
+  }
+}
